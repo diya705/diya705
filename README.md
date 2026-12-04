@@ -8,7 +8,7 @@
 
 ---
 
-<img align="right" src="https://raw.githubusercontent.com/diya705/diya705/main/character.gif" width="280" alt="Diya as a cartoon developer" />
+<img align="right" src="https://raw.githubusercontent.com/diya705/diya705/main/5-character.gif" width="280" alt="Diya as a cartoon developer" />
 
 ### 👩‍💻 About Me
 
